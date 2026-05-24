@@ -1,0 +1,15 @@
+# Compilados
+build/
+dist/
+
+# Configuración local de NetBeans (rutas de máquina, no del proyecto)
+nbproject/private/
+
+# Enunciado y documentación entregable
+*.pdf
+*.docx
+*.odt
+
+# Miscelánea
+*.class
+*.jar
